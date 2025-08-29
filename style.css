@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Arial, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+/* Contenedor centrado tipo PDF */
+header,
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 44px;
+  /* grande como el PDF */
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 16px 0 8px;
+}
+
+/* ===== BOTONES ===== */
+nav>ul.toolbar {
+  list-style: none;
+  /* quita el punto negro */
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 8px 0 12px;
+}
+
+.nav-button {
+  font-size: 16px;
+  background: rgb(234, 82, 214);
+  color: #fff;
+  font-weight: 700;
+  padding: 8px 12px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav-button:hover {
+  background: #fff;
+  color: rgb(233, 68, 211);
+  border: 2px solid rgb(233, 68, 211);
+}
+
+
+main {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 32px;
+  margin: 12px 0 40px;
+}
+
+
+.section-data-book {
+  align-items: flex-start;
+}
+
+.section-data-book h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.data-book {
+  margin-left: 18px;
+  display: grid;
+  gap: 6px;
+}
+
+
+.right-col {
+  display: grid;
+  gap: 22px;
+}
+
+.right-col h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.description-book {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.description-book>p {
+  max-width: 70ch;
+}
+
+
+.extra-section {
+  margin-top: 4px;
+}
+
+.two-cols {
+  column-count: 2;
+  column-gap: 28px;
+  column-fill: balance;
+}
+
+.two-cols p {
+  text-align: justify;
+  line-height: 1.5;
+  max-width: none;
+}
+
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .two-cols {
+    column-count: 1;
+  }
+}
